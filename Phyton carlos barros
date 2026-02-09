@@ -1,0 +1,108 @@
+### Calculo de la superficie de un cuadrado conociendo uno de sus lados
+"""lado = int(input("Ingrese el valor del lado de la figura a calcular: "))
+
+area = lado * lado
+
+print("el area de la figura cuadrada es:", area)"""
+
+### Ejercicio: Asigna dos números a variables y realiza las operaciones
+#  básicas (suma, resta, multiplicación y división)
+
+"""N1 = int(input("Ingrese el primer numero: "))
+N2 = int(input("Ingrese el segundo numero: "))
+
+suma = N1 + N2
+print("resultado suma", suma)
+
+resta = N1 - N2
+print("resutlado resta", resta)
+
+multiplicacion = N1 * N2
+print("resultado multiplicación", multiplicacion)
+
+division = N1 / N2
+print("resultado division", division)"""
+
+
+### Ejercicio: Asigna un número a una variable y utiliza operadores de asignación para incrementar y decrementar su valor.
+
+"""x = 10
+x += 5
+x -= 3
+print(x)"""
+
+### Ejercicio: Crea dos variables de tipo string y realiza la concatenación
+
+"""palabra1 = "hola "
+palabra2 = "como estas"
+
+frase = palabra1 + palabra2
+
+print(frase)"""
+
+### Ejercicio: Asigna dos valores booleanos y realiza operaciones lógicas (AND, OR, NOT).
+
+"""a = True
+b = False
+print(a and b)
+print(a or b)
+print(not a)
+"""
+
+###Asigna dos números decimales y realiza operaciones de redondeo y potencia
+
+"""x = 3.7
+y = 2.3
+print(round(x))
+print(round(y))
+print(x ** y)
+"""
+### Crea dos listas y realiza operaciones de concatenación y repetición.
+
+"""lista1 = [1, 2, 3]
+lista2 = [4, 5, 6]
+print(lista1 + lista2)
+print(lista1 * 3)
+"""
+
+### Asigna un número entero e implementa operadores de comparación (<, >, ==). 
+
+"""x = 10
+print(x < 15)
+print(x > 5)
+print(x == 10)
+"""
+
+### Asigna dos números enteros y utiliza operadores módulo y de división entera.
+
+"""a = 17
+b = 5
+print(a % b)
+print(a // b)
+"""
+
+### Crea dos tuplas y realiza operaciones de concatenación y repetición
+
+"""tupla1 = (1, 2, 3)
+tupla2 = (4, 5, 6)
+print(tupla1 + tupla2)
+print(tupla1 * 3)
+"""
+
+###Realiza operaciones aritméticas con variables de diferentes tipos.
+
+"""
+entero = 10
+decimal = 2.5
+booleano = True
+
+print(entero + decimal)
+print(entero - decimal)
+print(entero * decimal)
+print(entero / decimal)
+print(entero + booleano)
+print(decimal ** booleano)
+"""
+
+
+
